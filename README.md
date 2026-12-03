@@ -47,7 +47,6 @@ struct dev me = {
   <a href="https://github.com/gabk9/C-eval"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=gabk9&repo=C-eval&theme=dark&hide_border=true" alt="C-eval" /></a>
   <a href="https://github.com/gabk9/Cclicker"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=gabk9&repo=Cclicker&theme=dark&hide_border=true" alt="Cclicker" /></a>
   <a href="https://github.com/gabk9/BitWorkbench"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=gabk9&repo=BitWorkbench&theme=dark&hide_border=true" alt="BitWorkbench" /></a>
-  <a href="https://github.com/gabk9/Scripts-VSCode"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=gabk9&repo=Scripts-VSCode&theme=dark&hide_border=true" alt="Scripts-VSCode" /></a>
   <a href="https://github.com/gabk9/PSAutoPair"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=gabk9&repo=PSAutoPair&theme=dark&hide_border=true" alt="PSAutoPair" /></a>
   <a href"https://github.com/gabk9/attack-shark-x11-cross-platform"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=gabk9&repo=attack-shark-x11-cross-platform&theme=dark&hide_border=true" alt="attack-shark-x11-cross-platform" /></a>
 </p>
